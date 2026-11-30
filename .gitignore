@@ -1,0 +1,15 @@
+# Gradle & build outputs
+.gradle/
+build/
+app/build/
+out/
+
+# Local SDK / environment paths
+local.properties
+
+# OS & editor files
+.DS_Store
+*.iml
+.idea/
+*.swp
+*~
