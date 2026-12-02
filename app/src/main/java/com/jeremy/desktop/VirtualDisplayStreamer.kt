@@ -23,13 +23,15 @@ class VirtualDisplayStreamer(
         stop()
         outputStream = stream
         val displayManager = context.getSystemService(Context.DISPLAY_SERVICE) as? DisplayManager
+        val flags = DisplayManager.VIRTUAL_DISPLAY_FLAG_PUBLIC or
+            DisplayManager.VIRTUAL_DISPLAY_FLAG_OWN_CONTENT_ONLY
         virtualDisplay = displayManager?.createVirtualDisplay(
             "ShizukuDesktopDisplay",
             width,
             height,
             densityDpi,
             surface,
-            DisplayManager.VIRTUAL_DISPLAY_FLAG_PUBLIC
+            flags
         )
     }
 
